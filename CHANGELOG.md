@@ -1,3 +1,11 @@
+## [1.3.1](https://github.com/icco/etu-mobile/compare/v1.3.0...v1.3.1) (2026-11-28)
+
+
+### Bug Fixes
+
+* **ci:** build one abi and skip the release aab on pull requests ([#281](https://github.com/icco/etu-mobile/issues/281)) ([32ec807](https://github.com/icco/etu-mobile/commit/32ec8072a38bd348ab0c4dea45cf737d8b21a54a))
+* offline queue, sign-in, and audit cleanups ([#282](https://github.com/icco/etu-mobile/issues/282)) ([450e2d9](https://github.com/icco/etu-mobile/commit/450e2d9b1aa042273e0e512a0b3a5dee88492f4c))
+
 # [1.3.0](https://github.com/icco/etu-mobile/compare/v1.2.1...v1.3.0) (2026-11-28)
 
 
