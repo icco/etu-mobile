@@ -16,7 +16,7 @@
   "dependencies": {
     "@bufbuild/protobuf": "^2.17.0",
     "@connectrpc/connect": "^2.3.0",
-    "@icco/etu-proto": "^2026.11.21102728",
+    "@icco/etu-proto": "^2026.11.30100852",
     "@react-native-async-storage/async-storage": "^3.1.1",
     "@react-native-community/datetimepicker": "9.3.0",
     "@react-native-documents/picker": "^12.1.0",
