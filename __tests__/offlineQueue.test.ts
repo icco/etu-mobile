@@ -179,6 +179,18 @@ describe('attachments', () => {
     expect(mockedCreateNote.mock.calls[0][6]).toBe(1795000000000);
   });
 
+  it('dates a queued note from when it was submitted, not when the request failed', async () => {
+    const now = jest.spyOn(Date, 'now').mockReturnValue(1795000000000);
+    mockedCreateNote.mockImplementation(() => {
+      now.mockReturnValue(1795000090000);
+      return Promise.reject(new ConnectError('down', Code.Unavailable));
+    });
+    await createNoteOrQueue('alice', 'tok', 'late');
+    now.mockRestore();
+
+    expect((await getPendingNotes())[0].createdAt).toBe(1795000000000);
+  });
+
   const photo = { data: 'aGVsbG8=', mimeType: 'image/png' };
 
   it('keeps attachment bytes out of storage and replays them', async () => {
