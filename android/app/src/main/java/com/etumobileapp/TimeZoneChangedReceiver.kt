@@ -9,16 +9,19 @@ import kotlin.concurrent.thread
 // expo-notifications sets each daily alarm at a fixed instant and only works out the next one after it fires.
 class TimeZoneChangedReceiver : BroadcastReceiver() {
   override fun onReceive(context: Context, intent: Intent) {
-    if (intent.action != Intent.ACTION_TIMEZONE_CHANGED) {
-      return
-    }
     val pending = goAsync()
     thread {
       try {
-        ExpoSchedulingDelegate(context.applicationContext).setupScheduledNotifications()
+        handle(context.applicationContext, intent)
       } finally {
         pending.finish()
       }
+    }
+  }
+
+  internal fun handle(context: Context, intent: Intent) {
+    if (intent.action == Intent.ACTION_TIMEZONE_CHANGED) {
+      ExpoSchedulingDelegate(context).setupScheduledNotifications()
     }
   }
 }
