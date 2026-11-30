@@ -35,6 +35,7 @@ interface NewNote {
   tags: string[];
   images?: UploadInput[];
   audios?: UploadInput[];
+  createdAt?: number;
 }
 
 export type CreateNoteResult =
@@ -165,7 +166,7 @@ export function enqueueNote(input: NewNote): Promise<QueuedNote> {
       tags: input.tags,
       images: fileNames(id, 'image', input.images),
       audios: fileNames(id, 'audio', input.audios),
-      createdAt: Date.now(),
+      createdAt: input.createdAt ?? Date.now(),
     };
     const files = [...(item.images ?? []), ...(item.audios ?? [])];
     try {
@@ -210,6 +211,7 @@ async function runFlush(userId: string, token: string): Promise<FlushResult> {
         item.tags,
         await loadFiles(item.images),
         await loadFiles(item.audios),
+        item.createdAt,
       );
     } catch (error) {
       if (error instanceof ConnectError && error.code === Code.InvalidArgument) {
@@ -258,6 +260,7 @@ export async function createNoteOrQueue(
   images?: UploadInput[],
   audios?: UploadInput[],
 ): Promise<CreateNoteResult> {
+  const createdAt = Date.now();
   const queued = await getPendingNotes().then(
     q => q.some(i => i.userId === userId),
     (error: unknown) => {
@@ -268,7 +271,7 @@ export async function createNoteOrQueue(
   if (queued) {
     const { error } = await flushPendingNotes(userId, token);
     if (error) {
-      await enqueueNote({ userId, content, tags, images, audios });
+      await enqueueNote({ userId, content, tags, images, audios, createdAt });
       return { status: 'queued' };
     }
   }
@@ -282,7 +285,7 @@ export async function createNoteOrQueue(
     if (uploading && error instanceof ConnectError && error.code === Code.DeadlineExceeded) {
       throw error;
     }
-    await enqueueNote({ userId, content, tags, images, audios });
+    await enqueueNote({ userId, content, tags, images, audios, createdAt });
     return { status: 'queued' };
   }
 }

@@ -1,4 +1,5 @@
 import { base64Decode } from '@bufbuild/protobuf/wire';
+import { timestampFromMs } from '@bufbuild/protobuf/wkt';
 import { notesClient, tagsClient, createHeaders } from './client';
 
 export interface UploadInput {
@@ -59,10 +60,18 @@ export async function createNote(
   content: string,
   tags: string[] = [],
   images?: UploadInput[],
-  audios?: UploadInput[]
+  audios?: UploadInput[],
+  createdAt?: number
 ) {
   const res = await notesClient.client.createNote(
-    { userId, content, tags, images: toUploads(images), audios: toUploads(audios) },
+    {
+      userId,
+      content,
+      tags,
+      images: toUploads(images),
+      audios: toUploads(audios),
+      createdAt: createdAt === undefined ? undefined : timestampFromMs(createdAt),
+    },
     uploadOptions(token, images, audios)
   );
   return res.note;
