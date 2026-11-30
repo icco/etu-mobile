@@ -210,6 +210,7 @@ async function runFlush(userId: string, token: string): Promise<FlushResult> {
         item.tags,
         await loadFiles(item.images),
         await loadFiles(item.audios),
+        item.createdAt,
       );
     } catch (error) {
       if (error instanceof ConnectError && error.code === Code.InvalidArgument) {

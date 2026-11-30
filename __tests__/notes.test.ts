@@ -90,6 +90,17 @@ describe('createNote', () => {
     );
   });
 
+  it('sends the time the note was written', async () => {
+    notes.createNote.mockResolvedValue({ note });
+
+    await createNote('alice', 'tok', 'hello', [], undefined, undefined, 1795000000500);
+
+    expect(notes.createNote.mock.calls[0][0].createdAt).toMatchObject({
+      seconds: 1795000000n,
+      nanos: 500000000,
+    });
+  });
+
   it('decodes base64 images and audio', async () => {
     notes.createNote.mockResolvedValue({ note });
 
