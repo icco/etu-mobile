@@ -17,6 +17,7 @@ Etu mobile — React Native journaling app using typed Connect clients from `@ic
 - `src/reminders/` — local daily reminders via `expo-notifications`.
 - `src/context/AuthContext.tsx` — auth state + secure token storage (react-native-keychain).
 - `src/navigation/` — single root stack (auth + MainTabs + note screens); deep links use `etu://`.
+- Kotlin tests live in `android/app/src/test/` (`cd android && ./gradlew :app:testDebugUnitTest`).
 - Tests live in `__tests__/`; `__mocks__/etu-proto.js` stands in for `@icco/etu-proto`
   (add new services there too). `jest.setup.js` mocks react-query, navigation, and native modules.
 

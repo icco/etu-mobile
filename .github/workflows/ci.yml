@@ -71,6 +71,8 @@ jobs:
         run: pnpm install --frozen-lockfile
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Kotlin unit tests
+        run: cd android && ./gradlew :app:testDebugUnitTest --no-daemon
       - name: Build debug APK
         run: |
           cd android

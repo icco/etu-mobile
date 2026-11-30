@@ -84,6 +84,9 @@ android {
     compileSdk rootProject.ext.compileSdkVersion
 
     namespace "com.etumobileapp"
+    testOptions {
+        unitTests.includeAndroidResources = true
+    }
     defaultConfig {
         applicationId "com.timeclimbers.etu"
         // react-native-config must reflect the namespace, not applicationId.
@@ -137,6 +140,9 @@ dependencies {
     implementation("io.grpc:grpc-okhttp:1.75.0")
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.17")
+    testImplementation("androidx.test:core:1.7.0")
 
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")
