@@ -177,8 +177,8 @@ importers:
         specifier: ^2.3.0
         version: 2.3.0(@bufbuild/protobuf@2.17.0)
       '@icco/etu-proto':
-        specifier: ^2026.11.21102728
-        version: 2026.11.21102728(@connectrpc/connect@2.3.0(@bufbuild/protobuf@2.17.0))
+        specifier: ^2026.11.30100852
+        version: 2026.11.30100852(@connectrpc/connect@2.3.0(@bufbuild/protobuf@2.17.0))
       '@react-native-async-storage/async-storage':
         specifier: ^3.1.1
         version: 3.1.1(react-native@0.88.1(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@21.0.0(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.88.1(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.3)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
@@ -1124,8 +1124,8 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@icco/etu-proto@2026.11.21102728':
-    resolution: {integrity: sha512-GoRSS11qSIM+Sdqhbzf07jUrf6Cf6ImlNalx4lMr7jZZkHCv/djMDRqF/QvG68NmHbDadKGl0WTAmK5eVJFJqQ==, tarball: https://npm.pkg.github.com/download/@icco/etu-proto/2026.11.21102728/1196cb779a1d70efdcc4ffc37879d7bf763b1630}
+  '@icco/etu-proto@2026.11.30100852':
+    resolution: {integrity: sha512-FDbPJioKbb/nj/u1FKKR/ooPE+3YD5LyLK+qY9+/H2diiDwTfCB5uaaGL5PJuTJN99Oju9vS30E/4is52cWxxw==, tarball: https://npm.pkg.github.com/download/@icco/etu-proto/2026.11.30100852/f986f3ecf296110e40c2843debf1cfb3d56223f5}
     engines: {node: '>=26'}
     peerDependencies:
       '@connectrpc/connect': ^2.0.0
@@ -5862,7 +5862,7 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@icco/etu-proto@2026.11.21102728(@connectrpc/connect@2.3.0(@bufbuild/protobuf@2.17.0))':
+  '@icco/etu-proto@2026.11.30100852(@connectrpc/connect@2.3.0(@bufbuild/protobuf@2.17.0))':
     dependencies:
       '@bufbuild/protobuf': 2.17.0
       '@connectrpc/connect': 2.3.0(@bufbuild/protobuf@2.17.0)
