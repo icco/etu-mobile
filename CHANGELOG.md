@@ -1,3 +1,11 @@
+## [1.3.2](https://github.com/icco/etu-mobile/compare/v1.3.1...v1.3.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* date notes written offline by when they were written ([#284](https://github.com/icco/etu-mobile/issues/284)) ([74e2b5b](https://github.com/icco/etu-mobile/commit/74e2b5be54e7339100c22ac203d2415c33791a41)), closes [icco/etu-backend#200](https://github.com/icco/etu-backend/issues/200)
+* reschedule reminders when the phone changes time zone ([#283](https://github.com/icco/etu-mobile/issues/283)) ([d3473fa](https://github.com/icco/etu-mobile/commit/d3473fa9b918a851e06dd8317f73b96044bc7e52))
+
 ## [1.3.1](https://github.com/icco/etu-mobile/compare/v1.3.0...v1.3.1) (2026-11-28)
 
 
