@@ -18,7 +18,7 @@
     "@connectrpc/connect": "^2.4.2",
     "@icco/etu-proto": "^2026.12.25140901",
     "@react-native-async-storage/async-storage": "^3.2.1",
-    "@react-native-community/datetimepicker": "9.3.0",
+    "@react-native-community/datetimepicker": "9.3.1",
     "@react-native-documents/picker": "^12.1.0",
     "@react-navigation/bottom-tabs": "^7.24.0",
     "@react-navigation/elements": "^2.9.49",
