@@ -262,8 +262,8 @@ importers:
         specifier: ^0.37.2
         version: 0.37.2(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
       react-native-nitro-sound:
-        specifier: 0.2.24
-        version: 0.2.24(94977b455a33fd8f4383bdad2a9e2d2d)
+        specifier: 0.2.28
+        version: 0.2.28(94977b455a33fd8f4383bdad2a9e2d2d)
       react-native-safe-area-context:
         specifier: ^5.11.1
         version: 5.11.1(react-native@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
@@ -4126,8 +4126,8 @@ packages:
       react: '*'
       react-native: '*'
 
-  react-native-nitro-sound@0.2.24:
-    resolution: {integrity: sha512-j9BEWrcjvQcqi43iS3LXbOKS5IiIteD/V7J3/Rb3D0YrFZUBFAvun283fG72/PFvIYiylZPmH8eXvNgXffrTBw==}
+  react-native-nitro-sound@0.2.28:
+    resolution: {integrity: sha512-T2Lwl5G6NxUcvJz5XYjmTXadyDydawKcQ8gG24ixGNuklIb4x1l1roDfU5QKDJz676KYuV+XhlewicB3vIq9zQ==}
     engines: {node: '>=22.21.0'}
     peerDependencies:
       expo: '>=50.0.0'
@@ -9657,7 +9657,7 @@ snapshots:
       react: 19.3.0
       react-native: 0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.0)(supports-color@8.1.1)
 
-  react-native-nitro-sound@0.2.24(94977b455a33fd8f4383bdad2a9e2d2d):
+  react-native-nitro-sound@0.2.28(94977b455a33fd8f4383bdad2a9e2d2d):
     dependencies:
       react: 19.3.0
       react-native: 0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(@react-native-community/cli@21.1.2(supports-color@8.1.1)(typescript@6.0.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.4)(react@19.3.0)(supports-color@8.1.1)
