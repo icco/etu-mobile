@@ -50,6 +50,7 @@ jobs:
             @semantic-release/changelog@7.0.0
             @semantic-release/exec@7.1.0
             @semantic-release/git@11.0.1
+            conventional-changelog-conventionalcommits@9.3.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
