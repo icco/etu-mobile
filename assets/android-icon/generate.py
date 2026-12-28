@@ -51,12 +51,12 @@ def gradient(linear):
     return node
 
 
-def vector(source, destination):
+def vector(source, destination, size=108):
     root = ET.parse(source).getroot()
     gradients = {g.attrib['id']: g for g in root.iter(NS + 'linearGradient')}
-    output = ET.Element('vector', {'xmlns:android': ANDROID, 'xmlns:aapt': AAPT, 'android:width': '108dp',
-                                  'android:height': '108dp', 'android:viewportWidth': '108',
-                                  'android:viewportHeight': '108'})
+    output = ET.Element('vector', {'xmlns:android': ANDROID, 'xmlns:aapt': AAPT, 'android:width': f'{size}dp',
+                                  'android:height': f'{size}dp', 'android:viewportWidth': str(size),
+                                  'android:viewportHeight': str(size)})
     names = {'d': 'pathData', 'fill': 'fillColor', 'fill-rule': 'fillType',
              'stroke': 'strokeColor', 'stroke-width': 'strokeWidth', 'stroke-linecap': 'strokeLineCap',
              'stroke-linejoin': 'strokeLineJoin'}
@@ -81,7 +81,7 @@ def main():
     # Android displays the central 72dp of a 108dp adaptive layer.
     full = svg(background + mark, '18 18 72 72')
     (HERE / 'icon.svg').write_text(full + '\n')
-    (HERE / 'logo.svg').write_text(svg(mark, '26 24 60.5 60.5') + '\n')
+    (HERE / 'logo.svg').write_text(svg(mark, '30 30 48 48') + '\n')
     render(full, HERE / 'play-store.png', 512)
     # Play requires 1024x500 with no alpha, so paint the background before dropping the channel.
     render(f'<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500"><path fill="{BACKGROUND}" d="M0 0H1024V500H0Z"/><svg x="262" y="0" width="500" height="500" viewBox="9 9 90 90">{mark}</svg></svg>', HERE / 'feature-graphic.png', 1024)
@@ -100,6 +100,8 @@ def main():
                 render(svg(body, '18 18 72 72'), RES / f'mipmap-{density}/{name}.png', size)
         vector(HERE / 'foreground.svg', RES / 'drawable/ic_launcher_foreground.xml')
         vector(HERE / 'monochrome.svg', RES / 'drawable/ic_launcher_monochrome.xml')
+        # The status bar draws this at 24dp, so the mark fills the canvas instead of the launcher safe zone.
+        vector(HERE / 'notification.svg', RES / 'drawable/ic_notification.xml', 24)
         (RES / 'values/ic_launcher_colors.xml').write_text(
             f'<resources>\n    <color name="ic_launcher_background">{BACKGROUND}</color>\n</resources>\n')
         for version in [26, 33]:
@@ -120,8 +122,8 @@ def main():
                                       '<rect x="18" y="18" width="72" height="72" rx="18"/>',
                                       '<rect x="18" y="18" width="72" height="72" rx="4"/>']):
             index = row * 3 + column
-            fill = BACKGROUND if row == 0 else '#E8DEF8'
-            art = mark if row == 0 else mono.replace('#FFFFFF', '#4F378B')
+            fill = BACKGROUND if row == 0 else '#D2E8EF'
+            art = mark if row == 0 else mono.replace('#FFFFFF', '#2E3440')
             tiles.append(f'<svg x="{column * 120}" y="{row * 120}" width="120" height="120" viewBox="0 0 108 108">'
                          f'<defs><clipPath id="m{index}">{mask}</clipPath></defs>'
                          f'<g clip-path="url(#m{index})"><path fill="{fill}" d="M0 0H108V108H0Z"/>{art}</g></svg>')

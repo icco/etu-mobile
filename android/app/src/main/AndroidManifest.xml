@@ -20,7 +20,7 @@
       android:supportsRtl="true">
       <meta-data
           android:name="expo.modules.notifications.default_notification_icon"
-          android:resource="@drawable/ic_launcher_monochrome" />
+          android:resource="@drawable/ic_notification" />
       <receiver
         android:name=".TimeZoneChangedReceiver"
         android:exported="false">
