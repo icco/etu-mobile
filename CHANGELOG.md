@@ -1,3 +1,10 @@
+## [1.3.6](https://github.com/icco/etu-mobile/compare/v1.3.5...v1.3.6) (2026-12-28)
+
+### Bug Fixes
+
+* **ci:** cut a major release for untyped breaking commits ([#300](https://github.com/icco/etu-mobile/issues/300)) ([9c3a6f6](https://github.com/icco/etu-mobile/commit/9c3a6f69d81a4bac3282a501f0b2bc6015517f3b))
+* **ci:** list every commit type in release notes ([#299](https://github.com/icco/etu-mobile/issues/299)) ([d3a18a1](https://github.com/icco/etu-mobile/commit/d3a18a1b081349c842a3800f54589aff66e3af6e))
+
 ## [1.3.5](https://github.com/icco/etu-mobile/compare/v1.3.4...v1.3.5) (2026-12-27)
 
 ## [1.3.4](https://github.com/icco/etu-mobile/compare/v1.3.3...v1.3.4) (2026-12-15)
