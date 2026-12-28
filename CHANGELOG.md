@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/icco/etu-mobile/compare/v1.3.6...v1.4.0) (2026-12-28)
+
+### Features
+
+* redesign app icon and notification icon ([#301](https://github.com/icco/etu-mobile/issues/301)) ([420cf98](https://github.com/icco/etu-mobile/commit/420cf98b6935f917a11f7c9af45ef00587521386))
+
 ## [1.3.6](https://github.com/icco/etu-mobile/compare/v1.3.5...v1.3.6) (2026-12-28)
 
 ### Bug Fixes
