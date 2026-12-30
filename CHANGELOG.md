@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/icco/etu-mobile/compare/v1.4.0...v1.4.1) (2026-12-30)
+
+### Miscellaneous Chores
+
+* **deps:** bump node-forge from 1.4.5 to 1.5.0 ([#302](https://github.com/icco/etu-mobile/issues/302)) ([9172c97](https://github.com/icco/etu-mobile/commit/9172c97fd44419b37fefa101e987a0027fcffb44)), closes [PKCS#12](https://github.com/icco/PKCS/issues/12)
+
 ## [1.4.0](https://github.com/icco/etu-mobile/compare/v1.3.6...v1.4.0) (2026-12-28)
 
 ### Features
