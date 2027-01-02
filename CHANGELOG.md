@@ -1,3 +1,9 @@
+## [1.4.2](https://github.com/icco/etu-mobile/compare/v1.4.1...v1.4.2) (2027-01-02)
+
+### Miscellaneous Chores
+
+* **deps:** bump minimatch from 11.0.23 to 11.0.31 ([#304](https://github.com/icco/etu-mobile/issues/304)) ([276c6e5](https://github.com/icco/etu-mobile/commit/276c6e5f7d726f2082ab89231edbedba1fd0979c))
+
 ## [1.4.1](https://github.com/icco/etu-mobile/compare/v1.4.0...v1.4.1) (2026-12-30)
 
 ### Miscellaneous Chores
